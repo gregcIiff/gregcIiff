@@ -5,4 +5,4 @@
  <img src="https://myimgs.org/storage/images/103091/3fdd324d0496e23ef53a6d2ebe264a52-no-bg-previewcarve.png" width=20% height=20%>
 
 
-${\text{\color{#fce8c7} ʚ ♡ ɞ  }}$
+${\text{\color{#fce8c7} i wanna kms }}$
